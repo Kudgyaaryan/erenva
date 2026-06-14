@@ -1,0 +1,11 @@
+{% extends "admin/change_list.html" %}
+
+{% block content %}
+  {# Inject the import form HTML as a script tag for the JS to pick up #}
+  {% if import_form_html %}
+    <script type="text/html" id="import-form-data">
+      {{ import_form_html }}
+    </script>
+  {% endif %}
+  {{ block.super }}
+{% endblock %}

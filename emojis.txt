@@ -1,0 +1,9 @@
+SoftwareCard.jsx: 🔥
+mockData.js: { id: 1, name: "CRM",                  slug: "crm",                   icon: "🤝", color: "#4285F4", tool_count: 48 },
+mockData.js: { id: 2, name: "Project Management",   slug: "project-management",    icon: "📋", color: "#34A853", tool_count: 63 },
+mockData.js: { id: 3, name: "Marketing Automation", slug: "marketing-automation",  icon: "📣", color: "#FBBC04", tool_count: 31 },
+mockData.js: { id: 4, name: "HR Software",          slug: "hr-software",           icon: "👥", color: "#EA4335", tool_count: 27 },
+mockData.js: { id: 5, name: "Communication",        slug: "communication",         icon: "💬", color: "#9C27B0", tool_count: 19 },
+mockData.js: { id: 6, name: "Analytics",            slug: "analytics",             icon: "📊", color: "#00BCD4", tool_count: 42 },
+mockData.js: { id: 7, name: "Design Tools",         slug: "design-tools",          icon: "🎨", color: "#FF5722", tool_count: 35 },
+CategoryPage.jsx: <p style={{ fontSize: "2rem", marginBottom: "0.5rem" }}>🔍</p>
